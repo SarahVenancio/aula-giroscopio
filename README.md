@@ -1,50 +1,53 @@
-# Welcome to your Expo app 👋
+# Jogo do Giroscópio 🧭
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este é um jogo de celular simples, desenvolvido com **React Native** e **Expo**, onde o jogador usa o giroscópio do dispositivo para controlar uma bola e coletar orbes azuis.
 
-## Get started
+![Vídeo demonstrativo](/assets/Game_Orbe.gif)
 
-1. Install dependencies
+-----
 
-   ```bash
-   npm install
-   ```
+## Funcionalidades
 
-2. Start the app
+  * **Controles por Giroscópio:** Incline seu dispositivo para mover a bola do jogador.
+  * **Objetivo:** Colete o máximo de orbes azuis que puder dentro de um tempo limite de 30 segundos.
+  * **Pontuação:** Sua pontuação aumenta cada vez que você coleta um orbe.
+  * **Estados do Jogo:** O jogo inclui uma tela de início, a tela principal de jogo e uma tela de fim de jogo que exibe sua pontuação final.
+  * **Design Responsivo:** O jogo se ajusta automaticamente a diferentes tamanhos de tela.
 
-   ```bash
-   npx expo start
-   ```
+-----
 
-In the output, you'll find options to open the app in a
+## Como Jogar
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1.  Abra o aplicativo em um dispositivo móvel.
+2.  Na tela de início, toque em **"Começar Jogo"**.
+3.  Incline o seu dispositivo para mover a bola laranja pela tela.
+4.  Seu objetivo é colidir com os orbes azuis para coletá-los.
+5.  O jogo dura 30 segundos. Tente obter a maior pontuação possível.
+6.  Quando o tempo acabar, a tela de fim de jogo mostrará sua pontuação final.
+7.  Toque em **"Jogar Novamente"** para começar um novo jogo.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+-----
 
-## Get a fresh project
+## Como Baixar o Jogo
 
-When you're ready, run:
+Este jogo é um projeto de desenvolvimento e não pode ser instalado diretamente de uma loja de aplicativos. Para executá-lo, você precisará configurar um ambiente de desenvolvimento em seu computador.
 
-```bash
-npm run reset-project
-```
+### Requisitos
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Para rodar este jogo, você precisa ter:
 
-## Learn more
+1.  **Node.js e npm** (ou yarn) instalados na sua máquina.
+2.  **Expo CLI** instalado globalmente (`npm install -g expo-cli`).
+3.  O aplicativo **Expo Go** instalado no seu celular (disponível na Google Play Store e na App Store).
 
-To learn more about developing your project with Expo, look at the following resources:
+### Passo a Passo
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+1.  **Salve o Código:** Salve o código-fonte fornecido em um arquivo chamado `App.js` ou `NewGame.tsx` em uma pasta no seu computador.
+2.  **Inicie o Projeto:** Abra o terminal na pasta onde você salvou o arquivo e execute o comando para iniciar o servidor de desenvolvimento do Expo:
+    ```bash
+    expo start
+    ```
+3.  **Conecte seu Celular:** O Expo exibirá um código QR no terminal e no navegador.
+      * Abra o aplicativo **Expo Go** no seu celular.
+      * Na tela inicial do Expo Go, use a câmera do seu celular para escanear o código QR exibido no terminal ou no navegador.
+4.  **Execute o Jogo:** O Expo Go fará o download do código JavaScript do jogo e o executará no seu dispositivo. Você verá a tela inicial do jogo, **"Jogo do Giroscópio"**, e poderá começar a jogar.
