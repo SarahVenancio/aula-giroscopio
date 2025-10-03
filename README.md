@@ -2,11 +2,14 @@
 
 Este é um jogo de celular simples, desenvolvido com **React Native** e **Expo**, onde o jogador usa o giroscópio do dispositivo para controlar uma bola e coletar orbes azuis.
 
-![Vídeo demonstrativo](/assets/Game_Orbe.gif)
+## 🎥 Demonstração da Aplicação  
+<p align="center">
+  <img src="assets/Game_Orbe.gif" alt="Demonstração do App" width="300"/>
+</p>
 
 -----
 
-## Funcionalidades
+## 🚀 Funcionalidades
 
   * **Controles por Giroscópio:** Incline seu dispositivo para mover a bola do jogador.
   * **Objetivo:** Colete o máximo de orbes azuis que puder dentro de um tempo limite de 30 segundos.
@@ -16,7 +19,7 @@ Este é um jogo de celular simples, desenvolvido com **React Native** e **Expo**
 
 -----
 
-## Como Jogar
+## 🎮 Como Jogar
 
 1.  Abra o aplicativo em um dispositivo móvel.
 2.  Na tela de início, toque em **"Começar Jogo"**.
@@ -28,7 +31,7 @@ Este é um jogo de celular simples, desenvolvido com **React Native** e **Expo**
 
 -----
 
-## Como Baixar o Jogo
+## ⚙️ Como Baixar o Jogo
 
 Este jogo é um projeto de desenvolvimento e não pode ser instalado diretamente de uma loja de aplicativos. Para executá-lo, você precisará configurar um ambiente de desenvolvimento em seu computador.
 
