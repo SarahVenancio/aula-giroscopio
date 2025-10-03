@@ -45,10 +45,10 @@ Para rodar este jogo, você precisa ter:
 
 ### Passo a Passo
 
-1.  **Salve o Código:** Salve o código-fonte fornecido em um arquivo chamado `App.js` ou `NewGame.tsx` em uma pasta no seu computador.
+1.  **Salve o Código:** Salve o código-fonte fornecido em um arquivo chamado `NewGame.tsx` em uma pasta no seu computador.
 2.  **Inicie o Projeto:** Abra o terminal na pasta onde você salvou o arquivo e execute o comando para iniciar o servidor de desenvolvimento do Expo:
     ```bash
-    expo start
+    npm start
     ```
 3.  **Conecte seu Celular:** O Expo exibirá um código QR no terminal e no navegador.
       * Abra o aplicativo **Expo Go** no seu celular.
